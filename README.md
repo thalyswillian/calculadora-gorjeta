@@ -18,7 +18,7 @@ Abra o arquivo `index.html` no navegador, informe o valor da conta e a porcentag
 
 ## Status
 
-🚧 Em desenvolvimento: estrutura e visual prontos; a lógica de cálculo em JavaScript é o próximo passo.
+✅ Concluído: estrutura, visual e lógica de cálculo prontos e testados.
 
 ## Autor
 
